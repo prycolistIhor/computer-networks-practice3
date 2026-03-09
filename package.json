@@ -1,16 +1,25 @@
 {
-  "name": "practice3",
-  "version": "1.0.0",
+  "name": "@lapych/practice3",
+  "version": "1.2.3",
   "description": "",
+  "keywords": [],
+  "homepage": "https://github.com/prycolistIhor/computer-networks-practice3#readme",
+  "bugs": {
+    "url": "https://github.com/prycolistIhor/computer-networks-practice3/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/prycolistIhor/computer-networks-practice3.git"
+  },
+  "license": "ISC",
+  "author": "Ihor",
+  "type": "npm",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "node test.js"
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
   "dependencies": {
+    "concat-stream": "^2.0.0",
     "how-to-npm": "^2.5.1",
     "which": "^6.0.1",
     "workshopper-adventure": "^7.0.0"
